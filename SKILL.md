@@ -1,6 +1,6 @@
 ---
 name: agentic-verify
-description: Check that a finished task really meets its goal, with an independent checker that gets the task and the result but never the builder's own claims of success. Use before reporting a non-trivial task as done (a feature, a fix, a migration, a release, a data change), when another agent reports work as done, and when the user asks to verify, double-check or confirm that something works. Not for reviewing code style or finding bugs in a diff, and not for one-line changes.
+description: Check that a finished task really meets its goal, with an independent checker that gets the task and the result but never the builder's own claims of success. Use before reporting a non-trivial task as done (a feature, a fix, a migration, a release, a data change), when another agent or a teammate says work is done and you are asked to confirm it before a ticket, task or release is closed, and when the user asks to verify, double-check or confirm that something works. Not for reviewing code style or finding bugs in a diff, and not for one-line changes.
 allowed-tools: Read Write Bash Glob Grep
 user-invocable: true
 metadata:
