@@ -2,6 +2,8 @@
 
 Copy this, fill it in, and leave out anything that says the work succeeded.
 
+Every location in the brief must be reachable from where the checker runs. A subagent shares your machine; another agent may run on another computer and cannot read your local files or an unpushed branch. Push the branch, give a URL, or share the files (for example with the agent-files skill) before you hand the brief over.
+
 ```markdown
 # Task
 <the request in the person's words>

@@ -12,6 +12,8 @@ amp-send.sh <checker-agent> "Verify: <task>" "Check this task against its criter
 
 Put [checker.md](checker.md) in the checker agent's instructions once, so every brief gets the same rules. The checker replies to the same thread with its verdict.
 
+The checker may run on another host: every path in the brief must be something it can reach (a pushed branch, a URL, a shared file), not a folder on your machine.
+
 ## Task cards
 
 If the task is on a card (agent-tasks skill), write the verdict on it: `checked by <checker>: PASS` with the evidence, or `FAIL` with the failed criteria. Move the card to review only after a `PASS`. A person approves from there, on the dashboard or the phone.
