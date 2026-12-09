@@ -4,11 +4,15 @@ In AI Maestro the checker can be a separate agent: its own session, its own memo
 
 ## Hand-off
 
-Send the brief as a message (agent-messaging skill), with the brief file attached:
+Send the brief as a message (agent-messaging skill), with the brief itself in the message body:
 
 ```bash
-amp-send.sh <checker-agent> "Verify: <task>" "Check this task against its criteria. Answer with the verdict format in your instructions." --attach .verify/<task>-brief.md
+amp-send.sh <checker-agent> "Verify: <task>" "$(cat .verify/<task>-brief.md)
+
+Check this task against its criteria. Reply with the verdict format in your instructions."
 ```
+
+A brief is short text, so the body is enough; attach only large evidence the checker needs.
 
 Put [checker.md](checker.md) in the checker agent's instructions once, so every brief gets the same rules. The checker replies to the same thread with its verdict.
 
