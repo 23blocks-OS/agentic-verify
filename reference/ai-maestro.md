@@ -1,0 +1,21 @@
+# With AI Maestro
+
+In AI Maestro the checker can be a separate agent: its own session, its own memory of how this team's work usually fails, and no access to the builder's conversation.
+
+## Hand-off
+
+Send the brief as a message (agent-messaging skill), with the brief file attached:
+
+```bash
+amp-send.sh <checker-agent> "Verify: <task>" "Check this task against its criteria. Answer with the verdict format in your instructions." --attach .verify/<task>-brief.md
+```
+
+Put [checker.md](checker.md) in the checker agent's instructions once, so every brief gets the same rules. The checker replies to the same thread with its verdict.
+
+## Task cards
+
+If the task is on a card (agent-tasks skill), write the verdict on it: `checked by <checker>: PASS` with the evidence, or `FAIL` with the failed criteria. Move the card to review only after a `PASS`. A person approves from there, on the dashboard or the phone.
+
+## Choosing the checker
+
+Any agent that did not work on the task can check it. A team that ships often can keep one agent for this job; it then learns the team's usual failure points. Give it read access to what it must inspect, and no write access to production.
